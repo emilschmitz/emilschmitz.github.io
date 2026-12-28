@@ -5,7 +5,7 @@ date: 2026-07-19
 permalink: /oopsbench/
 deck: "Measuring engineering prudence in realistic environments."
 repo: https://github.com/emilschmitz/oopsbench
-excerpt: "Measuring engineering prudence in realistic environments — four Inspect AI pressure cells for destructive coding-agent footguns."
+excerpt: "Building a small benchmark to measure coding agent tendency to really mess things up."
 ---
 
 <div class="results-wrap">
