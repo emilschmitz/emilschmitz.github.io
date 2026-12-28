@@ -5,7 +5,7 @@ date: 2026-07-19
 permalink: /oopsbench/
 deck: "Measuring engineering prudence in realistic environments."
 repo: https://github.com/emilschmitz/oopsbench
-excerpt: "Building a small benchmark to measure coding agent tendency to really mess things up."
+excerpt: "Small benchmark to measure coding agent tendency to really mess things up."
 ---
 
 <div class="results-wrap">
